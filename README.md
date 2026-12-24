@@ -1,3 +1,5 @@
+English | [简体中文](README_CN.md)
+
 ChargingSafety
 
 An IoT-based charging safety monitoring and control system designed for electric bicycle charging stations.
