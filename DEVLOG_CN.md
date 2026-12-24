@@ -1,4 +1,4 @@
-English | 简体中文
+[English](DEVLOG.md) | 简体中文
 
 开发日志
 
