@@ -23,13 +23,14 @@ Design Decisions
 * Prioritized single-device charging safety control.
 * Reserved multi-device load management for future development.
 
-Test Results
+### Test Results
 
-Test	Result
-Device connection	PASS
-Property reporting	PASS
-Remote command reception	PASS
-Command execution and response	Pending
+| Test | Result |
+|---|---|
+| Device connection | PASS |
+| Property reporting | PASS |
+| Remote command reception | PASS |
+| Command execution and response | Pending |
 
 Next Steps
 
